@@ -277,6 +277,4 @@ If you are new to RAG, follow this sequence:
 
 Start with Naive RAG, understand the fundamentals, and then explore Agentic RAG to see how AI agents can make retrieval more intelligent.
 
-If you find this repository helpful, consider giving it a ⭐.
-
 **Happy Learning! 🚀**
